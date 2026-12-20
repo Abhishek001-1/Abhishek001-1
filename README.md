@@ -135,7 +135,8 @@ I'm a Full-Stack & AI Engineer passionate about building intelligent, AI-driven 
 
 # 📊 GitHub Stats:
 
-![GitHub Stats](./profile/github-stats.svg)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abhishek001-1&show_icons=true&hide_rank=true&theme=dark)
+
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Abhishek001-1&theme=dark&hide_border=false)
 
